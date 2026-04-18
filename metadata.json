@@ -1,0 +1,9 @@
+{
+  "name": "Remix: مطبخ العالم - المساعد الذكي",
+  "description": "تطبيق يوفر وصفات طبخ عالمية متكاملة ومساعد فيديو لحظي ذكي يساعدك أثناء الطبخ بالصوت والصورة.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
